@@ -1,0 +1,600 @@
+2025-11-17 12:12:41,935 INFO manager.py __init__ ------start logging---------
+2025-11-17 12:12:41,936 INFO workflow_base.py __init__ init workflow
+2025-11-17 12:12:41,936 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-17 12:12:45,613 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-17 12:12:45,615 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-17 12:12:45,615 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-09-29T00:00:00Z) and (Timeframe le 2025-11-16T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-17 12:12:45,617 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-17 12:12:45,617 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-17 12:12:45,849 ERROR Aternity_data_load.py get_aternity_data Error encountered while fetching data from RestAPI: Client secret not found in keyring for service 'aternity_OAuth20' and username 'de3d5dad-d044-4d43-a5f8-9bb5902be527'. Please ensure the secret is set in your keyring.
+2025-11-17 12:12:45,850 ERROR custom_exceptions.py __init__ Unhandled Error: None
+2025-11-18 11:34:45,315 ERROR custom_exceptions.py __init__ Unhandled Error: Expecting property name enclosed in double quotes: line 11 column 17 (char 364)
+2025-11-18 13:06:20,156 INFO manager.py __init__ ------start logging---------
+2025-11-18 13:06:20,157 INFO workflow_base.py __init__ init workflow
+2025-11-18 13:06:20,157 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-18 13:06:24,106 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-18 13:06:24,108 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-18 13:06:24,108 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-09-30T00:00:00Z) and (Timeframe le 2025-11-17T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-18 13:06:24,109 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-18 13:06:24,109 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-18 13:06:24,335 ERROR Aternity_data_load.py get_aternity_data Error encountered while fetching data from RestAPI: No password found in keyring for service 'aternity_basic' and username 'aruna.kumari.v@intel.com'.
+2025-11-18 13:06:24,336 ERROR custom_exceptions.py __init__ Unhandled Error: None
+2025-11-18 14:10:27,590 INFO manager.py __init__ ------start logging---------
+2025-11-18 14:10:27,591 INFO workflow_base.py __init__ init workflow
+2025-11-18 14:10:27,591 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-18 14:10:30,673 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-18 14:10:30,675 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-18 14:10:30,676 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-09-30T00:00:00Z) and (Timeframe le 2025-11-17T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-18 14:10:30,676 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-18 14:10:30,677 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-18 14:21:18,588 ERROR Aternity_data_load.py get_aternity_data Error encountered while fetching data from RestAPI: HTTPSConnectionPool(host='us4-odata.aternity.com', port=443): Max retries exceeded with url: /aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME,%20'Microsoft%20PowerPoint',%20'Explorer',%20'Microsoft%20Teams',%20'Microsoft%20Outlook',%20'Microsoft%20Excel',%20'Web%20Browsing')%20and%20in(BROWSER,%20'Desktop%20Applications',%20'Chrome',%20'Edge'))%20and%20(TIMEFRAME%20ge%202025-09-30T00:00:00Z)%20and%20(TIMEFRAME%20le%202025-11-17T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL&$skip=4811453&$skiptoken=492,fullslow_42c8acef-91c5-44f0-9aba-2b4d880f7f25 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001939978AB10>, 'Connection to us4-odata.aternity.com timed out. (connect timeout=None)'))
+2025-11-18 14:21:18,589 ERROR custom_exceptions.py __init__ Unhandled Error: None
+2025-11-18 14:22:08,037 INFO manager.py __init__ ------start logging---------
+2025-11-18 14:22:08,037 INFO workflow_base.py __init__ init workflow
+2025-11-18 14:22:08,038 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-18 14:22:10,198 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-18 14:22:10,200 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-18 14:22:10,201 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-09-30T00:00:00Z) and (Timeframe le 2025-11-17T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-18 14:22:10,201 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-18 14:22:10,201 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-18 15:25:16,093 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-18 15:25:16,093 INFO Aternity_data_load.py get_aternity_data events loaded: 20691273
+2025-11-18 15:25:16,093 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-18 15:25:16,093 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-18 15:25:16,133 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-18 16:01:27,693 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-18 16:05:00,363 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-18 16:05:00,368 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 08:13:07,828 INFO manager.py __init__ ------start logging---------
+2025-11-19 08:13:07,828 INFO workflow_base.py __init__ init workflow
+2025-11-19 08:13:07,828 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 08:13:11,740 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 08:13:11,756 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 08:13:11,756 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 08:13:11,756 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 08:13:11,756 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 09:21:53,681 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 09:21:53,681 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 09:21:53,681 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 09:21:53,681 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 09:21:53,719 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 09:21:53,719 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 09:22:49,461 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 09:22:49,466 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 09:48:46,695 INFO manager.py __init__ ------start logging---------
+2025-11-19 09:48:46,696 INFO workflow_base.py __init__ init workflow
+2025-11-19 09:48:46,696 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 09:48:50,185 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 09:48:50,187 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 09:48:50,189 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 09:48:50,189 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 09:48:50,189 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 09:49:08,399 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 09:49:08,400 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 09:49:08,400 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 09:49:08,400 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 09:49:08,440 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 09:49:08,440 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 09:49:52,641 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 09:49:52,646 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 10:38:15,102 INFO manager.py __init__ ------start logging---------
+2025-11-19 10:38:15,103 INFO workflow_base.py __init__ init workflow
+2025-11-19 10:38:15,103 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 10:38:17,127 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 10:38:17,129 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 10:38:17,130 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 10:38:17,130 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 10:38:17,130 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 10:38:34,912 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 10:38:34,913 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 10:38:34,913 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 10:38:34,913 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 10:38:34,940 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 10:38:34,941 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 10:39:20,402 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 10:39:20,407 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 13:46:55,247 INFO manager.py __init__ ------start logging---------
+2025-11-19 13:46:55,248 INFO workflow_base.py __init__ init workflow
+2025-11-19 13:46:55,248 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 13:46:57,853 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 13:46:57,855 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 13:46:57,856 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 13:46:57,857 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 13:46:57,857 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 13:47:17,732 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 13:47:17,732 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 13:47:17,732 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 13:47:17,734 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 13:47:17,758 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 13:47:17,758 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 13:48:37,485 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 13:48:37,498 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 13:53:02,000 INFO manager.py __init__ ------start logging---------
+2025-11-19 13:53:02,001 INFO workflow_base.py __init__ init workflow
+2025-11-19 13:53:02,001 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 13:53:06,077 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 13:53:06,080 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 13:53:06,081 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 13:53:06,081 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 13:53:06,081 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 13:53:30,585 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 13:53:30,585 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 13:53:30,585 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 13:53:30,585 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 13:53:30,655 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 13:53:30,655 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 13:54:26,430 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 13:54:26,438 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 13:56:57,165 INFO manager.py __init__ ------start logging---------
+2025-11-19 13:56:57,167 INFO workflow_base.py __init__ init workflow
+2025-11-19 13:56:57,167 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 13:56:59,474 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 13:56:59,475 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 13:56:59,476 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 13:56:59,476 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 13:56:59,476 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 13:57:19,104 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 13:57:19,104 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 13:57:19,104 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 13:57:19,104 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 13:57:19,130 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 13:57:19,130 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 13:58:21,861 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 13:58:21,865 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 13:59:59,688 ERROR custom_exceptions.py __init__ Unhandled Error: ''
+2025-11-19 14:00:32,445 INFO manager.py __init__ ------start logging---------
+2025-11-19 14:00:32,445 INFO workflow_base.py __init__ init workflow
+2025-11-19 14:00:32,445 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 14:00:34,591 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 14:00:34,593 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 14:00:34,593 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 14:00:34,593 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 14:00:34,593 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 14:00:53,844 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 14:00:53,844 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 14:00:53,844 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 14:00:53,844 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 14:00:53,874 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 14:00:53,875 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 14:01:54,561 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 14:01:54,565 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 14:03:41,713 ERROR custom_exceptions.py __init__ Unhandled Error: "None of [Float64Index([ 27.86,   2.57,   2.17,   6.45,   5.96,   5.95,   7.66,  16.82,\n              262.57,   7.43,\n              ...\n              133.32,   9.65,  17.97,   0.59,   1.73, 102.64,  12.96,  39.33,\n               13.83,  18.66],\n             dtype='float64', length=119987)] are in the [columns]"
+2025-11-19 14:04:45,250 INFO manager.py __init__ ------start logging---------
+2025-11-19 14:04:45,250 INFO workflow_base.py __init__ init workflow
+2025-11-19 14:04:45,250 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 14:04:47,597 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 14:04:47,599 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 14:04:47,600 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 14:04:47,600 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 14:04:47,600 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 14:05:05,363 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 14:05:05,363 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 14:05:05,363 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 14:05:05,363 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 14:05:05,387 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 14:05:05,388 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 14:05:49,954 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 14:05:49,960 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 14:10:23,837 ERROR custom_exceptions.py __init__ Unhandled Error: 34.23699999999997
+2025-11-19 14:11:11,722 INFO manager.py __init__ ------start logging---------
+2025-11-19 14:11:11,723 INFO workflow_base.py __init__ init workflow
+2025-11-19 14:11:11,723 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 14:11:13,633 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 14:11:13,635 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 14:11:13,636 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 14:11:13,636 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 14:11:13,636 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 14:11:32,083 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 14:11:32,083 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 14:11:32,084 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 14:11:32,084 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 14:11:32,108 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 14:11:32,109 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 14:12:20,507 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 14:12:20,512 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 14:22:40,802 INFO manager.py __init__ ------start logging---------
+2025-11-19 14:22:40,803 INFO workflow_base.py __init__ init workflow
+2025-11-19 14:22:40,803 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 14:22:42,743 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 14:22:42,744 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 14:22:42,745 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 14:22:42,745 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 14:22:42,745 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 14:22:59,910 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 14:22:59,910 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 14:22:59,910 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 14:22:59,910 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 14:22:59,936 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 14:22:59,936 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 14:24:44,574 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 14:24:44,583 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 14:30:56,800 INFO manager.py __init__ ------start logging---------
+2025-11-19 14:30:56,801 INFO workflow_base.py __init__ init workflow
+2025-11-19 14:30:56,801 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 14:30:58,783 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 14:30:58,786 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 14:30:58,787 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 14:30:58,787 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 14:30:58,787 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 14:31:16,304 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 14:31:16,304 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 14:31:16,304 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 14:31:16,304 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 14:31:16,329 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 14:31:16,330 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 14:32:00,588 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 14:32:00,593 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 14:45:16,300 INFO manager.py __init__ ------start logging---------
+2025-11-19 14:45:16,301 INFO workflow_base.py __init__ init workflow
+2025-11-19 14:45:16,301 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 14:45:18,215 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 14:45:18,217 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 14:45:18,218 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 14:45:18,218 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 14:45:18,218 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 14:45:35,682 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 14:45:35,682 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 14:45:35,682 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 14:45:35,683 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 14:45:35,707 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 14:45:35,707 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 14:46:19,032 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 14:46:19,037 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 14:53:57,838 INFO manager.py __init__ ------start logging---------
+2025-11-19 14:53:57,838 INFO workflow_base.py __init__ init workflow
+2025-11-19 14:53:57,838 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 14:54:01,471 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 14:54:01,473 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 14:54:01,474 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 14:54:01,474 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 14:54:01,474 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 14:54:23,857 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 14:54:23,857 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 14:54:23,857 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 14:54:23,857 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 14:54:23,905 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 14:54:23,906 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 14:55:13,182 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 14:55:13,207 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 14:58:27,781 INFO manager.py __init__ ------start logging---------
+2025-11-19 14:58:27,782 INFO workflow_base.py __init__ init workflow
+2025-11-19 14:58:27,782 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 14:58:31,388 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 14:58:31,392 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 14:58:31,394 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 14:58:31,394 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 14:58:31,394 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 14:58:49,108 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 14:58:49,108 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 14:58:49,108 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 14:58:49,108 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 14:58:49,143 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 14:58:49,143 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 14:59:31,887 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 14:59:31,893 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 15:03:13,528 INFO manager.py __init__ ------start logging---------
+2025-11-19 15:03:13,529 INFO workflow_base.py __init__ init workflow
+2025-11-19 15:03:13,529 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 15:03:15,414 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 15:03:15,415 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 15:03:15,416 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 15:03:15,416 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 15:03:15,416 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 15:03:34,549 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 15:03:34,549 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 15:03:34,549 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 15:03:34,549 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 15:03:34,576 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 15:03:34,577 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 15:04:26,787 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 15:04:26,793 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-19 15:14:50,103 INFO manager.py __init__ ------start logging---------
+2025-11-19 15:14:50,104 INFO workflow_base.py __init__ init workflow
+2025-11-19 15:14:50,104 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-19 15:14:52,033 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-19 15:14:52,034 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-19 15:14:52,035 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-01T00:00:00Z) and (Timeframe le 2025-11-18T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-19 15:14:52,035 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-19 15:14:52,035 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-19 15:15:09,690 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-19 15:15:09,690 INFO Aternity_data_load.py get_aternity_data events loaded: 21103766
+2025-11-19 15:15:09,690 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-19 15:15:09,690 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-19 15:15:09,714 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-19 15:15:09,714 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-19 15:16:10,060 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-19 15:16:10,066 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 10:52:14,284 INFO manager.py __init__ ------start logging---------
+2025-11-20 10:52:14,285 INFO workflow_base.py __init__ init workflow
+2025-11-20 10:52:14,286 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 10:52:18,482 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 10:52:18,483 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 10:52:18,484 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 10:52:18,484 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 10:52:18,484 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 10:53:03,066 ERROR Aternity_data_load.py get_aternity_data Error encountered while fetching data from RestAPI: HTTPSConnectionPool(host='us4-odata.aternity.com', port=443): Max retries exceeded with url: /aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME,%20'Microsoft%20PowerPoint',%20'Explorer',%20'Microsoft%20Teams',%20'Microsoft%20Outlook',%20'Microsoft%20Excel',%20'Web%20Browsing')%20and%20in(BROWSER,%20'Desktop%20Applications',%20'Chrome',%20'Edge'))%20and%20(Timeframe%20ge%202025-10-02T00:00:00Z)%20and%20(Timeframe%20le%202025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001A8EF08C9D0>, 'Connection to us4-odata.aternity.com timed out. (connect timeout=None)'))
+2025-11-20 10:53:03,067 ERROR custom_exceptions.py __init__ Unhandled Error: None
+2025-11-20 10:54:25,169 INFO manager.py __init__ ------start logging---------
+2025-11-20 10:54:25,170 INFO workflow_base.py __init__ init workflow
+2025-11-20 10:54:25,170 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 10:54:27,092 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 10:54:27,094 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 10:54:27,095 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 10:54:27,095 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 10:54:27,095 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 12:04:11,276 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 12:04:11,277 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 12:04:11,277 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 12:04:11,277 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 12:04:11,357 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 12:04:11,358 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 12:05:38,292 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 12:05:38,299 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 12:55:40,201 INFO manager.py __init__ ------start logging---------
+2025-11-20 12:55:40,201 INFO workflow_base.py __init__ init workflow
+2025-11-20 12:55:40,201 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 12:55:43,682 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 12:55:43,683 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 12:55:43,685 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 12:55:43,686 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 12:55:43,686 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 12:56:14,271 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 12:56:14,272 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 12:56:14,273 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 12:56:14,273 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 12:56:14,444 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 12:56:14,450 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 12:57:08,378 ERROR custom_exceptions.py __init__ Unhandled Error: Unable to allocate 318. MiB for an array with shape (20831717,) and data type complex128
+2025-11-20 13:15:43,366 INFO manager.py __init__ ------start logging---------
+2025-11-20 13:15:43,367 INFO workflow_base.py __init__ init workflow
+2025-11-20 13:15:43,367 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 13:15:47,224 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 13:15:47,225 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 13:15:47,226 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 13:15:47,226 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 13:15:47,226 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 13:16:08,835 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 13:16:08,835 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 13:16:08,835 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 13:16:08,835 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 13:16:08,864 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 13:16:08,864 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 13:17:18,921 ERROR custom_exceptions.py __init__ Unhandled Error: Unable to allocate 159. MiB for an array with shape (20831717,) and data type float64
+2025-11-20 13:18:32,772 INFO manager.py __init__ ------start logging---------
+2025-11-20 13:18:32,772 INFO workflow_base.py __init__ init workflow
+2025-11-20 13:18:32,773 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 13:18:37,389 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 13:18:37,390 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 13:18:37,392 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 13:18:37,392 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 13:18:37,392 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 13:18:58,598 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 13:18:58,598 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 13:18:58,598 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 13:18:58,598 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 13:18:58,631 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 13:18:58,631 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 13:19:46,301 ERROR custom_exceptions.py __init__ Unhandled Error: Unable to allocate 159. MiB for an array with shape (20831717,) and data type float64
+2025-11-20 13:21:53,938 INFO manager.py __init__ ------start logging---------
+2025-11-20 13:21:53,940 INFO workflow_base.py __init__ init workflow
+2025-11-20 13:21:53,940 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 13:21:56,810 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 13:21:56,812 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 13:21:56,812 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 13:21:56,812 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 13:21:56,813 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 13:22:15,500 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 13:22:15,500 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 13:22:15,500 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 13:22:15,500 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 13:22:15,528 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 13:22:15,529 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 13:22:59,623 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 13:22:59,628 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 13:30:25,079 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent Ends
+2025-11-20 13:35:42,599 INFO manager.py __init__ ------start logging---------
+2025-11-20 13:35:42,599 INFO workflow_base.py __init__ init workflow
+2025-11-20 13:35:42,601 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 13:35:45,516 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 13:35:45,516 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 13:35:45,518 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 13:35:45,518 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 13:35:45,518 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 13:36:03,465 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 13:36:03,465 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 13:36:03,465 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 13:36:03,465 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 13:36:03,502 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 13:36:03,502 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 13:36:46,812 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 13:36:46,812 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 13:45:29,074 INFO manager.py __init__ ------start logging---------
+2025-11-20 13:45:29,074 INFO workflow_base.py __init__ init workflow
+2025-11-20 13:45:29,074 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 13:45:30,965 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 13:45:30,965 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 13:45:30,977 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 13:45:30,977 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 13:45:30,977 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 13:45:58,312 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 13:45:58,312 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 13:45:58,313 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 13:45:58,313 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 13:45:58,388 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 13:45:58,389 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 13:47:44,167 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 13:47:44,176 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 13:52:32,627 ERROR custom_exceptions.py __init__ Unhandled Error: 'Normalized_Event_count'
+2025-11-20 13:54:29,852 INFO manager.py __init__ ------start logging---------
+2025-11-20 13:54:29,852 INFO workflow_base.py __init__ init workflow
+2025-11-20 13:54:29,854 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 13:54:31,687 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 13:54:31,687 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 13:54:31,687 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 13:54:31,687 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 13:54:31,687 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 13:54:48,454 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 13:54:48,454 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 13:54:48,454 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 13:54:48,454 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 13:54:48,493 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 13:54:48,493 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 13:55:53,743 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 13:55:53,758 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 14:03:14,862 ERROR custom_exceptions.py __init__ Unhandled Error: 'DEVICE_NAME'
+2025-11-20 14:05:34,525 INFO manager.py __init__ ------start logging---------
+2025-11-20 14:05:34,525 INFO workflow_base.py __init__ init workflow
+2025-11-20 14:05:34,525 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 14:05:45,743 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 14:05:45,746 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 14:05:45,747 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 14:05:45,747 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 14:05:45,747 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 14:06:03,330 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 14:06:03,330 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 14:06:03,330 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 14:06:03,330 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 14:06:03,364 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 14:06:03,364 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 14:06:46,658 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 14:06:46,658 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 14:18:13,475 ERROR custom_exceptions.py __init__ Unhandled Error: 'DEVICE_NAME'
+2025-11-20 14:22:35,061 INFO manager.py __init__ ------start logging---------
+2025-11-20 14:22:35,061 INFO workflow_base.py __init__ init workflow
+2025-11-20 14:22:35,062 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 14:22:56,499 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 14:22:56,499 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 14:22:56,499 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 14:22:56,499 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 14:22:56,499 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 14:23:13,978 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 14:23:13,978 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 14:23:13,978 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 14:23:13,978 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 14:23:14,025 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 14:23:14,025 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 14:23:57,036 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 14:23:57,052 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 14:33:57,276 INFO manager.py __init__ ------start logging---------
+2025-11-20 14:33:57,277 INFO workflow_base.py __init__ init workflow
+2025-11-20 14:33:57,277 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 14:33:59,257 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 14:33:59,260 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 14:33:59,260 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 14:33:59,261 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 14:33:59,261 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 14:34:16,677 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 14:34:16,677 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 14:34:16,677 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 14:34:16,678 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 14:34:16,702 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 14:34:16,702 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 14:34:59,454 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 14:34:59,459 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 14:45:51,081 INFO manager.py __init__ ------start logging---------
+2025-11-20 14:45:51,082 INFO workflow_base.py __init__ init workflow
+2025-11-20 14:45:51,082 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 14:45:52,932 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 14:45:52,934 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 14:45:52,935 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 14:45:52,935 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 14:45:52,935 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 14:46:11,517 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 14:46:11,517 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 14:46:11,517 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 14:46:11,517 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 14:46:11,542 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 14:46:11,542 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 14:46:55,421 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 14:46:55,428 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 14:49:18,262 ERROR custom_exceptions.py __init__ Unhandled Error: "['top_5_perc_wait_perc'] not in index"
+2025-11-20 14:51:14,835 INFO manager.py __init__ ------start logging---------
+2025-11-20 14:51:14,835 INFO workflow_base.py __init__ init workflow
+2025-11-20 14:51:14,836 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 14:51:16,634 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 14:51:16,636 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 14:51:16,637 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 14:51:16,637 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 14:51:16,637 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 14:51:33,669 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 14:51:33,670 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 14:51:33,670 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 14:51:33,670 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 14:51:33,693 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 14:51:33,694 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 14:52:19,198 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 14:52:19,203 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 14:54:37,153 ERROR custom_exceptions.py __init__ Unhandled Error: (pymysql.err.OperationalError) (1054, "Unknown column 'overall_wait_perc' in 'field list'")
+[SQL: INSERT INTO `Weekly_agg_data_new` (`Identifier`, overall_wait_perc, week, overall_wait_time_total_mins, top_5_perc_wait_time_total_mins, top_5_perc_overall_wait_perc, custom_week, `Analysis_ID`, `Analysis_ID_Identifier`, `Run Date`) VALUES (%(Identifier)s, %(overall_wait_perc)s, %(week)s, %(overall_wait_time_total_mins)s, %(top_5_perc_wait_time_total_mins)s, %(top_5_perc_overall_wait_perc)s, %(custom_week)s, %(Analysis_ID)s, %(Analysis_ID_Identifier)s, %(Run_Date)s)]
+[parameters: ({'Identifier': 'chrome', 'overall_wait_perc': 0.131, 'week': 202540, 'overall_wait_time_total_mins': 12261.14, 'top_5_perc_wait_time_total_mins': 2358.31, 'top_5_perc_overall_wait_perc': 0.397, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_chrome', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft excel', 'overall_wait_perc': 1.241, 'week': 202540, 'overall_wait_time_total_mins': 54239.71, 'top_5_perc_wait_time_total_mins': 32850.06, 'top_5_perc_overall_wait_perc': 3.11, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft excel', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft outlook', 'overall_wait_perc': 0.46, 'week': 202540, 'overall_wait_time_total_mins': 45925.4, 'top_5_perc_wait_time_total_mins': 9629.68, 'top_5_perc_overall_wait_perc': 0.855, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft outlook', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft teams', 'overall_wait_perc': 0.013, 'week': 202540, 'overall_wait_time_total_mins': 1871.89, 'top_5_perc_wait_time_total_mins': 256.6, 'top_5_perc_overall_wait_perc': 0.024, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft teams', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'edge', 'overall_wait_perc': 0.179, 'week': 202540, 'overall_wait_time_total_mins': 3998.08, 'top_5_perc_wait_time_total_mins': 1468.45, 'top_5_perc_overall_wait_perc': 0.828, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_edge', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft powerpoint', 'overall_wait_perc': 0.369, 'week': 202540, 'overall_wait_time_total_mins': 6921.44, 'top_5_perc_wait_time_total_mins': 1189.27, 'top_5_perc_overall_wait_perc': 0.545, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft powerpoint', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'explorer', 'overall_wait_perc': 1.478, 'week': 202540, 'overall_wait_time_total_mins': 32857.12, 'top_5_perc_wait_time_total_mins': 6309.78, 'top_5_perc_overall_wait_perc': 2.42, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_explorer', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'chrome', 'overall_wait_perc': 0.13, 'week': 202541, 'overall_wait_time_total_mins': 12645.86, 'top_5_perc_wait_time_total_mins': 2558.26, 'top_5_perc_overall_wait_perc': 0.414, 'custom_week': 2025413, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_chrome', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}  ... displaying 10 of 49 total bound parameter sets ...  {'Identifier': 'microsoft excel', 'overall_wait_perc': 1.281, 'week': 202546, 'overall_wait_time_total_mins': 65866.38, 'top_5_perc_wait_time_total_mins': 41231.77, 'top_5_perc_overall_wait_perc': 3.313, 'custom_week': 2025463, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft excel', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft teams', 'overall_wait_perc': 0.014, 'week': 202546, 'overall_wait_time_total_mins': 2439.56, 'top_5_perc_wait_time_total_mins': 260.53, 'top_5_perc_overall_wait_perc': 0.02, 'custom_week': 2025463, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft teams', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)})]
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+2025-11-20 14:54:37,154 ERROR custom_exceptions.py __init__ Unhandled Error: (pymysql.err.OperationalError) (1054, "Unknown column 'overall_wait_perc' in 'field list'")
+[SQL: INSERT INTO `Weekly_agg_data_new` (`Identifier`, overall_wait_perc, week, overall_wait_time_total_mins, top_5_perc_wait_time_total_mins, top_5_perc_overall_wait_perc, custom_week, `Analysis_ID`, `Analysis_ID_Identifier`, `Run Date`) VALUES (%(Identifier)s, %(overall_wait_perc)s, %(week)s, %(overall_wait_time_total_mins)s, %(top_5_perc_wait_time_total_mins)s, %(top_5_perc_overall_wait_perc)s, %(custom_week)s, %(Analysis_ID)s, %(Analysis_ID_Identifier)s, %(Run_Date)s)]
+[parameters: ({'Identifier': 'chrome', 'overall_wait_perc': 0.131, 'week': 202540, 'overall_wait_time_total_mins': 12261.14, 'top_5_perc_wait_time_total_mins': 2358.31, 'top_5_perc_overall_wait_perc': 0.397, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_chrome', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft excel', 'overall_wait_perc': 1.241, 'week': 202540, 'overall_wait_time_total_mins': 54239.71, 'top_5_perc_wait_time_total_mins': 32850.06, 'top_5_perc_overall_wait_perc': 3.11, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft excel', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft outlook', 'overall_wait_perc': 0.46, 'week': 202540, 'overall_wait_time_total_mins': 45925.4, 'top_5_perc_wait_time_total_mins': 9629.68, 'top_5_perc_overall_wait_perc': 0.855, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft outlook', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft teams', 'overall_wait_perc': 0.013, 'week': 202540, 'overall_wait_time_total_mins': 1871.89, 'top_5_perc_wait_time_total_mins': 256.6, 'top_5_perc_overall_wait_perc': 0.024, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft teams', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'edge', 'overall_wait_perc': 0.179, 'week': 202540, 'overall_wait_time_total_mins': 3998.08, 'top_5_perc_wait_time_total_mins': 1468.45, 'top_5_perc_overall_wait_perc': 0.828, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_edge', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft powerpoint', 'overall_wait_perc': 0.369, 'week': 202540, 'overall_wait_time_total_mins': 6921.44, 'top_5_perc_wait_time_total_mins': 1189.27, 'top_5_perc_overall_wait_perc': 0.545, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft powerpoint', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'explorer', 'overall_wait_perc': 1.478, 'week': 202540, 'overall_wait_time_total_mins': 32857.12, 'top_5_perc_wait_time_total_mins': 6309.78, 'top_5_perc_overall_wait_perc': 2.42, 'custom_week': 2025403, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_explorer', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'chrome', 'overall_wait_perc': 0.13, 'week': 202541, 'overall_wait_time_total_mins': 12645.86, 'top_5_perc_wait_time_total_mins': 2558.26, 'top_5_perc_overall_wait_perc': 0.414, 'custom_week': 2025413, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_chrome', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}  ... displaying 10 of 49 total bound parameter sets ...  {'Identifier': 'microsoft excel', 'overall_wait_perc': 1.281, 'week': 202546, 'overall_wait_time_total_mins': 65866.38, 'top_5_perc_wait_time_total_mins': 41231.77, 'top_5_perc_overall_wait_perc': 3.313, 'custom_week': 2025463, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft excel', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)}, {'Identifier': 'microsoft teams', 'overall_wait_perc': 0.014, 'week': 202546, 'overall_wait_time_total_mins': 2439.56, 'top_5_perc_wait_time_total_mins': 260.53, 'top_5_perc_overall_wait_perc': 0.02, 'custom_week': 2025463, 'Analysis_ID': '81a09bdf-d0e5-41f1-91e5-1c711651c76a', 'Analysis_ID_Identifier': '81a09bdf-d0e5-41f1-91e5-1c711651c76a_microsoft teams', 'Run_Date': datetime.datetime(2025, 11, 20, 0, 0)})]
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+2025-11-20 14:58:18,726 INFO manager.py __init__ ------start logging---------
+2025-11-20 14:58:18,727 INFO workflow_base.py __init__ init workflow
+2025-11-20 14:58:18,727 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 14:58:20,910 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 14:58:20,912 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 14:58:20,912 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 14:58:20,913 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 14:58:20,913 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 14:58:38,166 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 14:58:38,166 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 14:58:38,166 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 14:58:38,166 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 14:58:38,185 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 14:58:38,186 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 14:59:20,846 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 14:59:20,850 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-20 15:07:24,174 INFO manager.py __init__ ------start logging---------
+2025-11-20 15:07:24,175 INFO workflow_base.py __init__ init workflow
+2025-11-20 15:07:24,175 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-20 15:07:27,984 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-20 15:07:27,987 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-20 15:07:27,988 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-02T00:00:00Z) and (Timeframe le 2025-11-19T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-20 15:07:27,988 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-20 15:07:27,988 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-20 15:07:45,948 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-20 15:07:45,948 INFO Aternity_data_load.py get_aternity_data events loaded: 20831717
+2025-11-20 15:07:45,948 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-20 15:07:45,948 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-20 15:07:45,988 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-20 15:07:45,988 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-20 15:08:31,181 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202540 for Metrics Wait percent
+2025-11-20 15:08:31,187 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202546 for Metrics Wait percent
+2025-11-24 08:46:50,232 INFO manager.py __init__ ------start logging---------
+2025-11-24 08:46:50,233 INFO workflow_base.py __init__ init workflow
+2025-11-24 08:46:50,233 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-24 08:46:55,043 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-24 08:46:55,045 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-24 08:46:55,046 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-06T00:00:00Z) and (Timeframe le 2025-11-23T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-24 08:46:55,046 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-24 08:46:55,046 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-24 08:47:39,325 ERROR Aternity_data_load.py get_aternity_data Error encountered while fetching data from RestAPI: HTTPSConnectionPool(host='us4-odata.aternity.com', port=443): Max retries exceeded with url: /aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME,%20'Microsoft%20PowerPoint',%20'Explorer',%20'Microsoft%20Teams',%20'Microsoft%20Outlook',%20'Microsoft%20Excel',%20'Web%20Browsing')%20and%20in(BROWSER,%20'Desktop%20Applications',%20'Chrome',%20'Edge'))%20and%20(Timeframe%20ge%202025-10-06T00:00:00Z)%20and%20(Timeframe%20le%202025-11-23T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000020B1660D390>, 'Connection to us4-odata.aternity.com timed out. (connect timeout=None)'))
+2025-11-24 08:47:39,325 ERROR custom_exceptions.py __init__ Unhandled Error: None
+2025-11-24 08:48:14,935 INFO manager.py __init__ ------start logging---------
+2025-11-24 08:48:14,935 INFO workflow_base.py __init__ init workflow
+2025-11-24 08:48:14,936 INFO workflow_multi_dataframe.py Run analysis start
+2025-11-24 08:48:17,228 INFO workflow_multi_dataframe.py Run start task get_aternity_data
+2025-11-24 08:48:17,231 INFO Aternity_data_load.py get_aternity_data start get events
+2025-11-24 08:48:17,232 INFO Aternity_data_load.py get_aternity_data get events query: https://us4-odata.aternity.com/aternity.odata/latest/APPLICATIONS_DAILY?$format=json&$filter=(in(APPLICATION_NAME, 'Microsoft PowerPoint', 'Explorer', 'Microsoft Teams', 'Microsoft Outlook', 'Microsoft Excel', 'Web Browsing') and in(BROWSER, 'Desktop Applications', 'Chrome', 'Edge')) and (Timeframe ge 2025-10-06T00:00:00Z) and (Timeframe le 2025-11-23T23:59:59Z)&$select=DEVICE_NAME,CALENDAR_DATE,APPLICATION_NAME,BROWSER,APPLICATION_USAGE_TIME_TOTAL,APPLICATION_WAIT_TIME_TOTAL,APPLICATION_HANG_TIME_TOTAL
+2025-11-24 08:48:17,232 INFO Aternity_data_load.py get_aternity_data Data Extraction starts from Aternity for Metrics :Wait percent
+2025-11-24 08:48:17,232 INFO Aternity_data_load.py get_aternity_data Execution starts for Link: APPLICATIONS_DAILY
+2025-11-24 10:30:42,248 INFO Aternity_data_load.py get_aternity_data Execution Finished for Link: APPLICATIONS_DAILY
+2025-11-24 10:30:42,249 INFO Aternity_data_load.py get_aternity_data events loaded: 24412371
+2025-11-24 10:30:42,249 INFO Aternity_data_load.py get_aternity_data Data Extraction Ends for Metrics :Wait percent
+2025-11-24 10:30:42,249 INFO workflow_multi_dataframe.py Run end task get_aternity_data
+2025-11-24 10:30:42,309 INFO workflow_multi_dataframe.py Run start task aternity_preprocessing_continuous
+2025-11-24 10:30:42,309 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous Preprocessing for Metrics Wait percent starts
+2025-11-24 10:31:53,769 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Starts from Week Minumum 202541 for Metrics Wait percent
+2025-11-24 10:31:53,778 INFO Anomaly_data_preprocessing_wait_hang.py aternity_preprocessing_continuous  Analysis Ends for Week Maximum 202547 for Metrics Wait percent
+2025-11-24 10:38:12,492 ERROR custom_exceptions.py __init__ Unhandled Error: (pymysql.err.OperationalError) (1054, "Unknown column 'unique_computer_top_5_perc_overall_wait_perc' in 'field list'")
+[SQL: INSERT INTO `Feature_set` (`Identifier`, unique_computer_slope_coef, unique_computer_const, `unique_computer_SSR_Deg1`, unique_computer_pvalue_slope, unique_computer_const_deg2, unique_computer_x1_deg2, unique_computer_x2_deg2, `unique_computer_SSR_Deg2`, unique_computer_pvalue_x1, unique_computer_pvalue_x2, unique_computer_top_5_perc_overall_wait_perc, unique_computer_top_5_perc_wait_time_total_mins, `unique_computer_Zscore`, `unique_computer_Slope`, `Event_count_slope_coef`, `Event_count_const`, `Event_count_SSR_Deg1`, `Event_count_pvalue_slope`, `Event_count_const_deg2`, `Event_count_x1_deg2`, `Event_count_x2_deg2`, `Event_count_SSR_Deg2`, `Event_count_pvalue_x1`, `Event_count_pvalue_x2`, `Event_count_overall_wait_perc`, `Event_count_overall_wait_time_total_mins`, `Event_count_Zscore`, `Event_count_Slope`, `Analysis_ID`, `Run Date`) VALUES (%(Identifier)s, %(unique_computer_slope_coef)s, %(unique_computer_const)s, %(unique_computer_SSR_Deg1)s, %(unique_computer_pvalue_slope)s, %(unique_computer_const_deg2)s, %(unique_computer_x1_deg2)s, %(unique_computer_x2_deg2)s, %(unique_computer_SSR_Deg2)s, %(unique_computer_pvalue_x1)s, %(unique_computer_pvalue_x2)s, %(unique_computer_top_5_perc_overall_wait_perc)s, %(unique_computer_top_5_perc_wait_time_total_mins)s, %(unique_computer_Zscore)s, %(unique_computer_Slope)s, %(Event_count_slope_coef)s, %(Event_count_const)s, %(Event_count_SSR_Deg1)s, %(Event_count_pvalue_slope)s, %(Event_count_const_deg2)s, %(Event_count_x1_deg2)s, %(Event_count_x2_deg2)s, %(Event_count_SSR_Deg2)s, %(Event_count_pvalue_x1)s, %(Event_count_pvalue_x2)s, %(Event_count_overall_wait_perc)s, %(Event_count_overall_wait_time_total_mins)s, %(Event_count_Zscore)s, %(Event_count_Slope)s, %(Analysis_ID)s, %(Run_Date)s)]
+[parameters: ({'Identifier': 'chrome', 'unique_computer_slope_coef': 0.18642857142894578, 'unique_computer_const': -37759.99000007582, 'unique_computer_SSR_Deg1': 8.339128571415142, 'unique_computer_pvalue_slope': 0.4794225018988824, 'unique_computer_const_deg2': -1.8408888635215196e-06, 'unique_computer_x1_deg2': -0.1864304969569765, 'unique_computer_x2_deg2': 9.204443968840843e-07, 'unique_computer_SSR_Deg2': 8.339108616588549, 'unique_computer_pvalue_x1': 0.47941770236908593, 'unique_computer_pvalue_x2': 0.4794177180639825, 'unique_computer_top_5_perc_overall_wait_perc': 0.434, 'unique_computer_top_5_perc_wait_time_total_mins': 2400.01, 'unique_computer_Zscore': 2.13, 'unique_computer_Slope': 1.26, 'Event_count_slope_coef': 0.18821428571574209, 'Event_count_const': -38121.67428600927, 'Event_count_SSR_Deg1': 11.91671071427183, 'Event_count_pvalue_slope': 0.54728148035772, 'Event_count_const_deg2': -1.8585428713312276e-06, 'Event_count_x1_deg2': -0.18821835363559763, 'Event_count_x2_deg2': 9.292714356111806e-07, 'Event_count_SSR_Deg2': 11.916667838462855, 'Event_count_pvalue_x1': 0.5472724590676155, 'Event_count_pvalue_x2': 0.5472724590112586, 'Event_count_overall_wait_perc': 0.136, 'Event_count_overall_wait_time_total_mins': 12921.54, 'Event_count_Zscore': 2.74, 'Event_count_Slope': 2.09, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'microsoft excel', 'unique_computer_slope_coef': 0.4671428571437949, 'unique_computer_const': -94616.98142876137, 'unique_computer_SSR_Deg1': 2.9780571428563527, 'unique_computer_pvalue_slope': 0.023916809633729066, 'unique_computer_const_deg2': -4.612748556940858e-06, 'unique_computer_x1_deg2': -0.46714227178440837, 'unique_computer_x2_deg2': 2.3063743131580957e-06, 'unique_computer_SSR_Deg2': 2.9780720900110746, 'unique_computer_pvalue_x1': 0.02391713158844962, 'unique_computer_pvalue_x2': 0.023917130284114303, 'unique_computer_top_5_perc_overall_wait_perc': 3.377, 'unique_computer_top_5_perc_wait_time_total_mins': 40265.3, 'unique_computer_Zscore': 1.5, 'unique_computer_Slope': 0.47, 'Event_count_slope_coef': 0.3214285714287719, 'Event_count_const': -65103.43000004061, 'Event_count_SSR_Deg1': 6.294228571441419, 'Event_count_pvalue_slope': 0.1899772020728995, 'Event_count_const_deg2': -3.1738951137455666e-06, 'Event_count_x1_deg2': -0.32142670590825073, 'Event_count_x2_deg2': 1.5869475219570692e-06, 'Event_count_SSR_Deg2': 6.294262406117248, 'Event_count_pvalue_x1': 0.18998034507171155, 'Event_count_pvalue_x2': 0.18998035313913567, 'Event_count_overall_wait_perc': 1.281, 'Event_count_overall_wait_time_total_mins': 65489.05, 'Event_count_Zscore': 0.68, 'Event_count_Slope': -0.03, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'microsoft outlook', 'unique_computer_slope_coef': 0.3382142857152206, 'unique_computer_const': -68503.27428590364, 'unique_computer_SSR_Deg1': 5.989910714285713, 'unique_computer_pvalue_slope': 0.162954423788621, 'unique_computer_const_deg2': -3.3396391087384892e-06, 'unique_computer_x1_deg2': -0.3382119317665113, 'unique_computer_x2_deg2': 1.6698195542714375e-06, 'unique_computer_SSR_Deg2': 5.989955299584635, 'unique_computer_pvalue_x1': 0.1629580922312014, 'unique_computer_pvalue_x2': 0.16295809218097335, 'unique_computer_top_5_perc_overall_wait_perc': 0.848, 'unique_computer_top_5_perc_wait_time_total_mins': 10693.58, 'unique_computer_Zscore': -0.71, 'unique_computer_Slope': -1.1, 'Event_count_slope_coef': 0.5389285714311565, 'Event_count_const': -109156.74857195215, 'Event_count_SSR_Deg1': 1.598967857142462, 'Event_count_pvalue_slope': 0.003957305852867851, 'Event_count_const_deg2': -5.321598074006508e-06, 'Event_count_x1_deg2': -0.5389288800652929, 'Event_count_x2_deg2': 2.6607990368474e-06, 'Event_count_SSR_Deg2': 1.5989585467907157, 'Event_count_pvalue_x1': 0.003957246686963789, 'Event_count_pvalue_x2': 0.003957246684479863, 'Event_count_overall_wait_perc': 0.487, 'Event_count_overall_wait_time_total_mins': 56922.09, 'Event_count_Zscore': 1.18, 'Event_count_Slope': 0.49, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'microsoft teams', 'unique_computer_slope_coef': -0.094285714285296, 'unique_computer_const': 19097.007142772432, 'unique_computer_SSR_Deg1': 10.487371428572581, 'unique_computer_pvalue_slope': 0.7444942585538091, 'unique_computer_const_deg2': 9.310132440140866e-07, 'unique_computer_x1_deg2': 0.09428557323283737, 'unique_computer_x2_deg2': -4.655065871570163e-07, 'unique_computer_SSR_Deg2': 10.487372247926606, 'unique_computer_pvalue_x1': 0.7444946328404781, 'unique_computer_pvalue_x2': 0.7444946510402118, 'unique_computer_top_5_perc_overall_wait_perc': 0.022, 'unique_computer_top_5_perc_wait_time_total_mins': 268.11, 'unique_computer_Zscore': 0.0, 'unique_computer_Slope': 0.88, 'Event_count_slope_coef': 0.5657142857163484, 'Event_count_const': -114582.03285756065, 'Event_count_SSR_Deg1': 2.2957714285744224, 'Event_count_pvalue_slope': 0.006906733506805408, 'Event_count_const_deg2': -5.586100218494558e-06, 'Event_count_x1_deg2': -0.5657155412376373, 'Event_count_x2_deg2': 2.7930501439064384e-06, 'Event_count_SSR_Deg2': 2.2957312113805877, 'Event_count_pvalue_x1': 0.00690642116391774, 'Event_count_pvalue_x2': 0.00690642080504008, 'Event_count_overall_wait_perc': 0.015, 'Event_count_overall_wait_time_total_mins': 2438.36, 'Event_count_Zscore': 2.47, 'Event_count_Slope': 1.44, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'edge', 'unique_computer_slope_coef': 0.31107142857495335, 'unique_computer_const': -63005.65142928535, 'unique_computer_SSR_Deg1': 6.672167857150175, 'unique_computer_pvalue_slope': 0.2134939596113426, 'unique_computer_const_deg2': -3.0716674159465066e-06, 'unique_computer_x1_deg2': -0.3110739024983867, 'unique_computer_x2_deg2': 1.535833707883292e-06, 'unique_computer_SSR_Deg2': 6.672124762624543, 'unique_computer_pvalue_x1': 0.21348960808786993, 'unique_computer_pvalue_x2': 0.21348960803095424, 'unique_computer_top_5_perc_overall_wait_perc': 0.925, 'unique_computer_top_5_perc_wait_time_total_mins': 1746.6, 'unique_computer_Zscore': 1.27, 'unique_computer_Slope': 0.51, 'Event_count_slope_coef': 0.512500000004031, 'Event_count_const': -103803.80000081644, 'Event_count_SSR_Deg1': 5.432625000007566, 'Event_count_pvalue_slope': 0.04815182984980862, 'Event_count_const_deg2': -5.060662494062307e-06, 'Event_count_x1_deg2': -0.5125034120173759, 'Event_count_x2_deg2': 2.53033124688294e-06, 'Event_count_SSR_Deg2': 5.432527078699233, 'Event_count_pvalue_x1': 0.04814945634112686, 'Event_count_pvalue_x2': 0.048149456318973785, 'Event_count_overall_wait_perc': 0.199, 'Event_count_overall_wait_time_total_mins': 5090.39, 'Event_count_Zscore': 2.75, 'Event_count_Slope': 1.46, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'microsoft powerpoint', 'unique_computer_slope_coef': 0.43428571428910434, 'unique_computer_const': -87961.96571497235, 'unique_computer_SSR_Deg1': 4.222085714285714, 'unique_computer_pvalue_slope': 0.05443792614368883, 'unique_computer_const_deg2': -4.288332512472937e-06, 'unique_computer_x1_deg2': -0.434288010134265, 'unique_computer_x2_deg2': 2.144166256110875e-06, 'unique_computer_SSR_Deg2': 4.222029881893763, 'unique_computer_pvalue_x1': 0.0544359450222769, 'unique_computer_pvalue_x2': 0.054435944997924667, 'unique_computer_top_5_perc_overall_wait_perc': 0.561, 'unique_computer_top_5_perc_wait_time_total_mins': 1340.61, 'unique_computer_Zscore': 1.75, 'unique_computer_Slope': 0.42, 'Event_count_slope_coef': 0.49392857143188035, 'Event_count_const': -100042.27000067019, 'Event_count_SSR_Deg1': 2.8002535714440175, 'Event_count_pvalue_slope': 0.017424771817297575, 'Event_count_const_deg2': -4.8772719433411386e-06, 'Event_count_x1_deg2': -0.4939310841676879, 'Event_count_x2_deg2': 2.4386359367049666e-06, 'Event_count_SSR_Deg2': 2.800184462699453, 'Event_count_pvalue_x1': 0.017423636186209596, 'Event_count_pvalue_x2': 0.017423637107195807, 'Event_count_overall_wait_perc': 0.383, 'Event_count_overall_wait_time_total_mins': 8341.11, 'Event_count_Zscore': 2.03, 'Event_count_Slope': 1.0, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'explorer', 'unique_computer_slope_coef': -0.13892857142930962, 'unique_computer_const': 28139.147143006667, 'unique_computer_SSR_Deg1': 9.275253571439046, 'unique_computer_pvalue_slope': 0.6125300977500341, 'unique_computer_const_deg2': 1.371847435338722e-06, 'unique_computer_x1_deg2': 0.13892973344958362, 'unique_computer_x2_deg2': -6.859237524519434e-07, 'unique_computer_SSR_Deg2': 9.275244421394259, 'unique_computer_pvalue_x1': 0.6125270353535994, 'unique_computer_pvalue_x2': 0.6125270177496027, 'unique_computer_top_5_perc_overall_wait_perc': 2.477, 'unique_computer_top_5_perc_wait_time_total_mins': 6774.49, 'unique_computer_Zscore': -0.35, 'unique_computer_Slope': 0.71, 'Event_count_slope_coef': 0.2303571428581083, 'Event_count_const': -46657.457143052685, 'Event_count_SSR_Deg1': 6.066796428558358, 'Event_count_pvalue_slope': 0.318849242655109, 'Event_count_const_deg2': -2.2746466172250234e-06, 'Event_count_x1_deg2': -0.2303580121830692, 'Event_count_x2_deg2': 1.1373233085458936e-06, 'Event_count_SSR_Deg2': 6.066785215050049, 'Event_count_pvalue_x1': 0.31884719706843034, 'Event_count_pvalue_x2': 0.31884719700474357, 'Event_count_overall_wait_perc': 1.507, 'Event_count_overall_wait_time_total_mins': 38757.95, 'Event_count_Zscore': 1.21, 'Event_count_Slope': 1.2, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)})]
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+2025-11-24 10:38:12,498 ERROR custom_exceptions.py __init__ Unhandled Error: (pymysql.err.OperationalError) (1054, "Unknown column 'unique_computer_top_5_perc_overall_wait_perc' in 'field list'")
+[SQL: INSERT INTO `Feature_set` (`Identifier`, unique_computer_slope_coef, unique_computer_const, `unique_computer_SSR_Deg1`, unique_computer_pvalue_slope, unique_computer_const_deg2, unique_computer_x1_deg2, unique_computer_x2_deg2, `unique_computer_SSR_Deg2`, unique_computer_pvalue_x1, unique_computer_pvalue_x2, unique_computer_top_5_perc_overall_wait_perc, unique_computer_top_5_perc_wait_time_total_mins, `unique_computer_Zscore`, `unique_computer_Slope`, `Event_count_slope_coef`, `Event_count_const`, `Event_count_SSR_Deg1`, `Event_count_pvalue_slope`, `Event_count_const_deg2`, `Event_count_x1_deg2`, `Event_count_x2_deg2`, `Event_count_SSR_Deg2`, `Event_count_pvalue_x1`, `Event_count_pvalue_x2`, `Event_count_overall_wait_perc`, `Event_count_overall_wait_time_total_mins`, `Event_count_Zscore`, `Event_count_Slope`, `Analysis_ID`, `Run Date`) VALUES (%(Identifier)s, %(unique_computer_slope_coef)s, %(unique_computer_const)s, %(unique_computer_SSR_Deg1)s, %(unique_computer_pvalue_slope)s, %(unique_computer_const_deg2)s, %(unique_computer_x1_deg2)s, %(unique_computer_x2_deg2)s, %(unique_computer_SSR_Deg2)s, %(unique_computer_pvalue_x1)s, %(unique_computer_pvalue_x2)s, %(unique_computer_top_5_perc_overall_wait_perc)s, %(unique_computer_top_5_perc_wait_time_total_mins)s, %(unique_computer_Zscore)s, %(unique_computer_Slope)s, %(Event_count_slope_coef)s, %(Event_count_const)s, %(Event_count_SSR_Deg1)s, %(Event_count_pvalue_slope)s, %(Event_count_const_deg2)s, %(Event_count_x1_deg2)s, %(Event_count_x2_deg2)s, %(Event_count_SSR_Deg2)s, %(Event_count_pvalue_x1)s, %(Event_count_pvalue_x2)s, %(Event_count_overall_wait_perc)s, %(Event_count_overall_wait_time_total_mins)s, %(Event_count_Zscore)s, %(Event_count_Slope)s, %(Analysis_ID)s, %(Run_Date)s)]
+[parameters: ({'Identifier': 'chrome', 'unique_computer_slope_coef': 0.18642857142894578, 'unique_computer_const': -37759.99000007582, 'unique_computer_SSR_Deg1': 8.339128571415142, 'unique_computer_pvalue_slope': 0.4794225018988824, 'unique_computer_const_deg2': -1.8408888635215196e-06, 'unique_computer_x1_deg2': -0.1864304969569765, 'unique_computer_x2_deg2': 9.204443968840843e-07, 'unique_computer_SSR_Deg2': 8.339108616588549, 'unique_computer_pvalue_x1': 0.47941770236908593, 'unique_computer_pvalue_x2': 0.4794177180639825, 'unique_computer_top_5_perc_overall_wait_perc': 0.434, 'unique_computer_top_5_perc_wait_time_total_mins': 2400.01, 'unique_computer_Zscore': 2.13, 'unique_computer_Slope': 1.26, 'Event_count_slope_coef': 0.18821428571574209, 'Event_count_const': -38121.67428600927, 'Event_count_SSR_Deg1': 11.91671071427183, 'Event_count_pvalue_slope': 0.54728148035772, 'Event_count_const_deg2': -1.8585428713312276e-06, 'Event_count_x1_deg2': -0.18821835363559763, 'Event_count_x2_deg2': 9.292714356111806e-07, 'Event_count_SSR_Deg2': 11.916667838462855, 'Event_count_pvalue_x1': 0.5472724590676155, 'Event_count_pvalue_x2': 0.5472724590112586, 'Event_count_overall_wait_perc': 0.136, 'Event_count_overall_wait_time_total_mins': 12921.54, 'Event_count_Zscore': 2.74, 'Event_count_Slope': 2.09, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'microsoft excel', 'unique_computer_slope_coef': 0.4671428571437949, 'unique_computer_const': -94616.98142876137, 'unique_computer_SSR_Deg1': 2.9780571428563527, 'unique_computer_pvalue_slope': 0.023916809633729066, 'unique_computer_const_deg2': -4.612748556940858e-06, 'unique_computer_x1_deg2': -0.46714227178440837, 'unique_computer_x2_deg2': 2.3063743131580957e-06, 'unique_computer_SSR_Deg2': 2.9780720900110746, 'unique_computer_pvalue_x1': 0.02391713158844962, 'unique_computer_pvalue_x2': 0.023917130284114303, 'unique_computer_top_5_perc_overall_wait_perc': 3.377, 'unique_computer_top_5_perc_wait_time_total_mins': 40265.3, 'unique_computer_Zscore': 1.5, 'unique_computer_Slope': 0.47, 'Event_count_slope_coef': 0.3214285714287719, 'Event_count_const': -65103.43000004061, 'Event_count_SSR_Deg1': 6.294228571441419, 'Event_count_pvalue_slope': 0.1899772020728995, 'Event_count_const_deg2': -3.1738951137455666e-06, 'Event_count_x1_deg2': -0.32142670590825073, 'Event_count_x2_deg2': 1.5869475219570692e-06, 'Event_count_SSR_Deg2': 6.294262406117248, 'Event_count_pvalue_x1': 0.18998034507171155, 'Event_count_pvalue_x2': 0.18998035313913567, 'Event_count_overall_wait_perc': 1.281, 'Event_count_overall_wait_time_total_mins': 65489.05, 'Event_count_Zscore': 0.68, 'Event_count_Slope': -0.03, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'microsoft outlook', 'unique_computer_slope_coef': 0.3382142857152206, 'unique_computer_const': -68503.27428590364, 'unique_computer_SSR_Deg1': 5.989910714285713, 'unique_computer_pvalue_slope': 0.162954423788621, 'unique_computer_const_deg2': -3.3396391087384892e-06, 'unique_computer_x1_deg2': -0.3382119317665113, 'unique_computer_x2_deg2': 1.6698195542714375e-06, 'unique_computer_SSR_Deg2': 5.989955299584635, 'unique_computer_pvalue_x1': 0.1629580922312014, 'unique_computer_pvalue_x2': 0.16295809218097335, 'unique_computer_top_5_perc_overall_wait_perc': 0.848, 'unique_computer_top_5_perc_wait_time_total_mins': 10693.58, 'unique_computer_Zscore': -0.71, 'unique_computer_Slope': -1.1, 'Event_count_slope_coef': 0.5389285714311565, 'Event_count_const': -109156.74857195215, 'Event_count_SSR_Deg1': 1.598967857142462, 'Event_count_pvalue_slope': 0.003957305852867851, 'Event_count_const_deg2': -5.321598074006508e-06, 'Event_count_x1_deg2': -0.5389288800652929, 'Event_count_x2_deg2': 2.6607990368474e-06, 'Event_count_SSR_Deg2': 1.5989585467907157, 'Event_count_pvalue_x1': 0.003957246686963789, 'Event_count_pvalue_x2': 0.003957246684479863, 'Event_count_overall_wait_perc': 0.487, 'Event_count_overall_wait_time_total_mins': 56922.09, 'Event_count_Zscore': 1.18, 'Event_count_Slope': 0.49, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'microsoft teams', 'unique_computer_slope_coef': -0.094285714285296, 'unique_computer_const': 19097.007142772432, 'unique_computer_SSR_Deg1': 10.487371428572581, 'unique_computer_pvalue_slope': 0.7444942585538091, 'unique_computer_const_deg2': 9.310132440140866e-07, 'unique_computer_x1_deg2': 0.09428557323283737, 'unique_computer_x2_deg2': -4.655065871570163e-07, 'unique_computer_SSR_Deg2': 10.487372247926606, 'unique_computer_pvalue_x1': 0.7444946328404781, 'unique_computer_pvalue_x2': 0.7444946510402118, 'unique_computer_top_5_perc_overall_wait_perc': 0.022, 'unique_computer_top_5_perc_wait_time_total_mins': 268.11, 'unique_computer_Zscore': 0.0, 'unique_computer_Slope': 0.88, 'Event_count_slope_coef': 0.5657142857163484, 'Event_count_const': -114582.03285756065, 'Event_count_SSR_Deg1': 2.2957714285744224, 'Event_count_pvalue_slope': 0.006906733506805408, 'Event_count_const_deg2': -5.586100218494558e-06, 'Event_count_x1_deg2': -0.5657155412376373, 'Event_count_x2_deg2': 2.7930501439064384e-06, 'Event_count_SSR_Deg2': 2.2957312113805877, 'Event_count_pvalue_x1': 0.00690642116391774, 'Event_count_pvalue_x2': 0.00690642080504008, 'Event_count_overall_wait_perc': 0.015, 'Event_count_overall_wait_time_total_mins': 2438.36, 'Event_count_Zscore': 2.47, 'Event_count_Slope': 1.44, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'edge', 'unique_computer_slope_coef': 0.31107142857495335, 'unique_computer_const': -63005.65142928535, 'unique_computer_SSR_Deg1': 6.672167857150175, 'unique_computer_pvalue_slope': 0.2134939596113426, 'unique_computer_const_deg2': -3.0716674159465066e-06, 'unique_computer_x1_deg2': -0.3110739024983867, 'unique_computer_x2_deg2': 1.535833707883292e-06, 'unique_computer_SSR_Deg2': 6.672124762624543, 'unique_computer_pvalue_x1': 0.21348960808786993, 'unique_computer_pvalue_x2': 0.21348960803095424, 'unique_computer_top_5_perc_overall_wait_perc': 0.925, 'unique_computer_top_5_perc_wait_time_total_mins': 1746.6, 'unique_computer_Zscore': 1.27, 'unique_computer_Slope': 0.51, 'Event_count_slope_coef': 0.512500000004031, 'Event_count_const': -103803.80000081644, 'Event_count_SSR_Deg1': 5.432625000007566, 'Event_count_pvalue_slope': 0.04815182984980862, 'Event_count_const_deg2': -5.060662494062307e-06, 'Event_count_x1_deg2': -0.5125034120173759, 'Event_count_x2_deg2': 2.53033124688294e-06, 'Event_count_SSR_Deg2': 5.432527078699233, 'Event_count_pvalue_x1': 0.04814945634112686, 'Event_count_pvalue_x2': 0.048149456318973785, 'Event_count_overall_wait_perc': 0.199, 'Event_count_overall_wait_time_total_mins': 5090.39, 'Event_count_Zscore': 2.75, 'Event_count_Slope': 1.46, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'microsoft powerpoint', 'unique_computer_slope_coef': 0.43428571428910434, 'unique_computer_const': -87961.96571497235, 'unique_computer_SSR_Deg1': 4.222085714285714, 'unique_computer_pvalue_slope': 0.05443792614368883, 'unique_computer_const_deg2': -4.288332512472937e-06, 'unique_computer_x1_deg2': -0.434288010134265, 'unique_computer_x2_deg2': 2.144166256110875e-06, 'unique_computer_SSR_Deg2': 4.222029881893763, 'unique_computer_pvalue_x1': 0.0544359450222769, 'unique_computer_pvalue_x2': 0.054435944997924667, 'unique_computer_top_5_perc_overall_wait_perc': 0.561, 'unique_computer_top_5_perc_wait_time_total_mins': 1340.61, 'unique_computer_Zscore': 1.75, 'unique_computer_Slope': 0.42, 'Event_count_slope_coef': 0.49392857143188035, 'Event_count_const': -100042.27000067019, 'Event_count_SSR_Deg1': 2.8002535714440175, 'Event_count_pvalue_slope': 0.017424771817297575, 'Event_count_const_deg2': -4.8772719433411386e-06, 'Event_count_x1_deg2': -0.4939310841676879, 'Event_count_x2_deg2': 2.4386359367049666e-06, 'Event_count_SSR_Deg2': 2.800184462699453, 'Event_count_pvalue_x1': 0.017423636186209596, 'Event_count_pvalue_x2': 0.017423637107195807, 'Event_count_overall_wait_perc': 0.383, 'Event_count_overall_wait_time_total_mins': 8341.11, 'Event_count_Zscore': 2.03, 'Event_count_Slope': 1.0, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)}, {'Identifier': 'explorer', 'unique_computer_slope_coef': -0.13892857142930962, 'unique_computer_const': 28139.147143006667, 'unique_computer_SSR_Deg1': 9.275253571439046, 'unique_computer_pvalue_slope': 0.6125300977500341, 'unique_computer_const_deg2': 1.371847435338722e-06, 'unique_computer_x1_deg2': 0.13892973344958362, 'unique_computer_x2_deg2': -6.859237524519434e-07, 'unique_computer_SSR_Deg2': 9.275244421394259, 'unique_computer_pvalue_x1': 0.6125270353535994, 'unique_computer_pvalue_x2': 0.6125270177496027, 'unique_computer_top_5_perc_overall_wait_perc': 2.477, 'unique_computer_top_5_perc_wait_time_total_mins': 6774.49, 'unique_computer_Zscore': -0.35, 'unique_computer_Slope': 0.71, 'Event_count_slope_coef': 0.2303571428581083, 'Event_count_const': -46657.457143052685, 'Event_count_SSR_Deg1': 6.066796428558358, 'Event_count_pvalue_slope': 0.318849242655109, 'Event_count_const_deg2': -2.2746466172250234e-06, 'Event_count_x1_deg2': -0.2303580121830692, 'Event_count_x2_deg2': 1.1373233085458936e-06, 'Event_count_SSR_Deg2': 6.066785215050049, 'Event_count_pvalue_x1': 0.31884719706843034, 'Event_count_pvalue_x2': 0.31884719700474357, 'Event_count_overall_wait_perc': 1.507, 'Event_count_overall_wait_time_total_mins': 38757.95, 'Event_count_Zscore': 1.21, 'Event_count_Slope': 1.2, 'Analysis_ID': '1b5e8986-4678-4ca2-8df6-d084b44f9ebf', 'Run_Date': datetime.datetime(2025, 11, 24, 0, 0)})]
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
